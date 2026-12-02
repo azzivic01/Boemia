@@ -1,0 +1,6 @@
+{
+  "name": "Casa Boêmia — Butecaria de Luxo",
+  "description": "Butecaria brasileira contemporânea. Gastronomia autoral na brasa, coquetelaria de alambique e hospitalidade noturna em uma experiência editorial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
